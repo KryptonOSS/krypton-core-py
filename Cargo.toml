@@ -1,0 +1,12 @@
+[package]
+name = "krypton-core"
+version = "0.4.2"
+edition = "2021"
+
+[lib]
+name = "krypton"
+crate-type = ["cdylib"]
+
+[dependencies]
+krypton-core = "0.4.2"
+pyo3 = { version = "0.24", features = ["extension-module"] }
