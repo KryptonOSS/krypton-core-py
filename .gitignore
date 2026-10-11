@@ -1,0 +1,5 @@
+.venv/
+target/
+*.krf
+__pycache__/
+.pytest_cache/

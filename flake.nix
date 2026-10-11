@@ -17,21 +17,17 @@
       in {
         devShells.default = pkgs.mkShell {
           packages = with pkgs; [
-            cargo
-            rustc
-            rustfmt
-            clippy
-
-            python
-            python.pkgs.maturin
+            # cargo
+            # rustc
+            # rustfmt
+            # clippy
+            #
+            # python
+            maturin
             python.pkgs.pytest
-            python.pkgs.pip
           ];
 
-          shellHook = ''
-            export PYO3_PYTHON="${python}/bin/python"
-            export PYTHONPATH="$PWD:$PYTHONPATH"
-
+          shellHook = '' 
             echo "Rust:   $(rustc --version)"
             echo "Python: $(python --version)"
           '';

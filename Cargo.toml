@@ -1,12 +1,14 @@
 [package]
-name = "krypton-core"
+name = "krypton-core-py"
 version = "0.4.2"
 edition = "2021"
+description = "Python bindings for krypton-core"
+license = "Apache-2.0"
 
 [lib]
 name = "krypton"
 crate-type = ["cdylib"]
 
 [dependencies]
-krypton-core = "0.4.2"
+krypton_core = { package = "krypton-core", version = "0.4.2" }
 pyo3 = { version = "0.24", features = ["extension-module"] }
